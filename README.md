@@ -1,7 +1,7 @@
 # Hi, I'm Ahmed Ali Mansy
 
 *Front-End Developer | Angular & TypeScript*
-Computer Science graduate (Modern Academy, 2022) based in Cairo, Egypt. I build responsive web apps with Angular, and I'm open to junior front-end roles (on-site, hybrid or remote).
+Computer Science graduate (Modern Academy, 2022) based in Cairo, Egypt. I build responsive web apps with Angular, and I'm open to front-end roles (on-site, hybrid or remote).
 
 ## Experience
 *Front-End Intern, GET Group* (Feb to May 2026)
