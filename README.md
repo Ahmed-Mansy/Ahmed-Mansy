@@ -1,34 +1,27 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=DD0031&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I'm+Ahmed+Ali+Mansy;Front-End+Developer+%7C+Angular+%26+TypeScript;Building+Scalable+%26+Responsive+Web+Apps" alt="Typing SVG" />
-</div>
+<h1 align="center">Hi, I'm Ahmed Ali Mansy</h1>
+<p align="center"><b>Front-End Developer | Angular & TypeScript</b><br/>Building Responsive Web Apps</p>
 
 <p align="center">
-  <a href="https://ahmed-mansy.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/ahmed-ali-753961209" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:Ahmed8Mansy@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://ahmed-mansy.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ahmed-ali-753961209"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ahmedalimansy1@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
-- 🔭 **Front-End Developer** specializing in **Angular & TypeScript**, based in Cairo, Egypt.
-- 🏢 Previously a **Front-End Developer Intern at GET Group**, building enterprise resource management workflows, reusable UI components, and REST API integrations[cite: 1].
-- 🎓 **B.Sc. in Computer Science** from Modern Academy (2022) & **ITI** Full-Stack Python Track alumnus[cite: 1].
-- ⚙️ Experienced in connecting Angular front-ends with **.NET** and **Django REST Framework** back-ends, real-time **WebSockets**, and **Electron** desktop apps[cite: 1].
-- 💼 **Open to Front-End roles** (On-site, Hybrid, or Remote).
+- Front-End Developer specializing in Angular and TypeScript, based in Cairo, Egypt.
+- Front-End Developer Intern at GET Group (Feb to May 2026): reusable UI components and Angular interfaces for a Resource Management System.
+- B.Sc. in Computer Science, Modern Academy (2022).
+- Connected Angular front ends with .NET and Django REST back ends.
+- Open to Front-End roles (on-site, hybrid or remote).
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
-**Front-End**
+*Front-End*
 <p>
   <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -40,33 +33,23 @@
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
 </p>
 
-**Back-End, Desktop & Tools**
+*Back-End and Tools*
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Django_REST-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework" />
+  <img src="https://img.shields.io/badge/Django_REST-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django REST" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" />
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :---: |
-| **MorphField** | Complete responsive front-end for a complexity-science consultancy platform with programs carousel, events, and auth integrated with a `.NET` back-end[cite: 1]. | `Angular` `TypeScript` `.NET API` | [Live Demo](https://your-morphfield-link.com) |
-| **E-Commerce App** | Full shopping experience featuring authentication, cart, wishlist, checkout flow, order tracking, and reusable UI components[cite: 1]. | `Angular 20` `TypeScript` `Tailwind CSS` | [Live Demo](https://your-ecommerce-link.com) |
-| **Social App** | Interactive social media web application with posts feed, comments system, and user profiles. | `Angular 20` `RxJS` `REST API` | [Live Demo](https://your-socialapp-link.com) |
-| **BistroPOS** | Desktop Point-of-Sale system managing dine-in, takeaway, and delivery orders with shift reporting and receipt printing[cite: 1]. | `Angular` `Electron` `Django` `PostgreSQL` | [Repo](#) |
-| **Laser Workshop System** | Real-time workshop operations and order tracking system with role-based admin/employee dashboards[cite: 1]. | `Angular` `Django` `WebSockets` `Redis` | [Repo](#) |
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="165" />
-</p>
+| *MorphField* | Front end of a real client's consultancy website with programs, events and auth, integrated with a .NET back end. | Angular TypeScript .NET API | [Live](https://www.morphfield.co) |
+| *E-Commerce App* | Shopping app with authentication, cart, wishlist, checkout and orders. | Angular 20 TypeScript Tailwind CSS | [Live](https://e-commerce-three-sepia-uosxtn5ely.vercel.app) |
+| *Social App* | Social media app with a posts feed, comments and user profiles. | Angular 20 RxJS REST API | [Live](https://social-app-iota-five.vercel.app) |
+| *BistroPOS* | Desktop point-of-sale system for dine-in, takeaway and delivery orders. | Angular Electron Django PostgreSQL | Private |
+| *Laser Workshop System* | Workshop order tracking system with admin and employee dashboards. | Angular Django | Private |
